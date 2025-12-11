@@ -1,0 +1,10 @@
+[package]
+name = "zig2rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "zig2rs"
+path = "src/main.rs"

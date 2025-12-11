@@ -1,0 +1,3 @@
+/target
+/zig-part/.zig-cache
+/zig-part/zig-out
